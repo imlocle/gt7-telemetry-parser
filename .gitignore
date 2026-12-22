@@ -206,4 +206,11 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# OS metadata
 .DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Default output from the UDP capture CLI
+/data/captures/
